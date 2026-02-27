@@ -1,0 +1,12 @@
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "after_load_dotenv", "load_dotenv_result": false, "env_path": "/home/elvis/langgraph_bot/intent_bot/.env", "env_exists": false}, "timestamp": 1772106399848.8276}
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "is_mock_mode", "api_key_len": 164, "mock_mode": false}, "timestamp": 1772106407915.503}
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "is_mock_mode", "api_key_len": 164, "mock_mode": false}, "timestamp": 1772106407915.835}
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "is_mock_mode", "api_key_len": 164, "mock_mode": false}, "timestamp": 1772106460385.1738}
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "is_mock_mode", "api_key_len": 164, "mock_mode": false}, "timestamp": 1772106462713.4287}
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "is_mock_mode", "api_key_len": 164, "mock_mode": false}, "timestamp": 1772106462716.7278}
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "is_mock_mode", "api_key_len": 164, "mock_mode": false}, "timestamp": 1772106462717.1785}
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "is_mock_mode", "api_key_len": 164, "mock_mode": false}, "timestamp": 1772106488174.4536}
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "is_mock_mode", "api_key_len": 164, "mock_mode": false}, "timestamp": 1772106724836.5168}
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "is_mock_mode", "api_key_len": 164, "mock_mode": false}, "timestamp": 1772106724837.275}
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "is_mock_mode", "api_key_len": 164, "mock_mode": false}, "timestamp": 1772106747180.3564}
+{"sessionId": "d12535", "message": "api_key_debug", "data": {"hypothesisId": "post-fix", "phase": "is_mock_mode", "api_key_len": 164, "mock_mode": false}, "timestamp": 1772106747180.734}

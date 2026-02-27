@@ -1,0 +1,15 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+
+# Data and session
+data/
+session_data.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
